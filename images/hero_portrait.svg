@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="60%" r="70%">
+      <stop offset="0%" stop-color="#E8D3B4"/>
+      <stop offset="100%" stop-color="#D4B896"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#C89A72"/>
+      <stop offset="100%" stop-color="#A87850"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  <!-- Subtle grain dots -->
+  <rect width="1000" height="1250" fill="none" opacity="0.06"
+        style="background-image:radial-gradient(rgba(110,96,85,0.3) 1px,transparent 1px);background-size:6px 6px"/>
+  <!-- Shoulders / body -->
+  <ellipse cx="500" cy="1150" rx="380" ry="320" fill="#B87A50" opacity="0.85"/>
+  <!-- Neck -->
+  <rect x="435" y="680" width="130" height="180" rx="60" fill="#C89A72"/>
+  <!-- Head -->
+  <ellipse cx="500" cy="560" rx="200" ry="230" fill="url(#skin)"/>
+  <!-- Hair -->
+  <ellipse cx="500" cy="360" rx="215" ry="160" fill="#2E241D" opacity="0.88"/>
+  <ellipse cx="310" cy="500" rx="55" ry="130" fill="#2E241D" opacity="0.82"/>
+  <ellipse cx="690" cy="500" rx="55" ry="130" fill="#2E241D" opacity="0.82"/>
+  <!-- Subtle face features -->
+  <ellipse cx="450" cy="570" rx="18" ry="10" fill="#8A6040" opacity="0.5"/>
+  <ellipse cx="550" cy="570" rx="18" ry="10" fill="#8A6040" opacity="0.5"/>
+  <path d="M460 650 Q500 680 540 650" stroke="#8A6040" stroke-width="6" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <!-- Warm vignette -->
+  <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+    <stop offset="60%" stop-color="transparent"/>
+    <stop offset="100%" stop-color="#C0886040"/>
+  </radialGradient>
+  <rect width="1000" height="1250" fill="url(#vig)"/>
+</svg>
